@@ -1,0 +1,128 @@
+const diseaseDetails = {
+  healthy: {
+    en: {
+      name: "Healthy Leaf",
+      about:
+        "The leaf is healthy. No disease symptoms are detected. The plant does not require any treatment.",
+      healthy: true,
+    },
+    hi: {
+      name: "स्वस्थ पत्ता",
+      about:
+        "पत्ता पूरी तरह स्वस्थ है। किसी भी रोग का लक्षण नहीं पाया गया।",
+      healthy: true,
+    },
+    mr: {
+      name: "निरोगी पान",
+      about:
+        "पान पूर्णपणे निरोगी आहे. कोणत्याही रोगाची लक्षणे आढळली नाहीत.",
+      healthy: true,
+    },
+  },
+
+  "Apple___Apple_scab": {
+    en: {
+      name: "Apple Scab",
+      about:
+        "Apple scab is a fungal disease that causes dark spots on apple leaves and fruits, reducing fruit quality.",
+      treatment:
+        "Spray Mancozeb or Captan fungicide every 7–10 days during early growth stage.",
+      prevention:
+        "Remove infected leaves, ensure good air circulation, and avoid overhead watering.",
+      healthy: false,
+      govLink: "https://icar.org.in",
+    },
+    hi: {
+      name: "सेब की पपड़ी",
+      about:
+        "यह एक फफूंद रोग है जो सेब के पत्तों और फलों पर काले धब्बे बनाता है।",
+      treatment:
+        "मैनकोजेब या कैप्टान का छिड़काव 7–10 दिन के अंतर से करें।",
+      prevention:
+        "संक्रमित पत्ते हटाएं और ऊपर से सिंचाई न करें।",
+      healthy: false,
+    },
+    mr: {
+      name: "सफरचंद करपा",
+      about:
+        "हा बुरशीजन्य रोग असून पानांवर काळे डाग पडतात.",
+      treatment:
+        "मॅन्कोझेब किंवा कॅप्टनची फवारणी करा.",
+      prevention:
+        "संक्रमित पाने काढून टाका व पाणी वरून देऊ नका.",
+      healthy: false,
+    },
+  },
+
+  "Apple___Black_rot": {
+    en: {
+      name: "Apple Black Rot",
+      about:
+        "Black rot causes circular dark lesions on leaves and rotting of fruits.",
+      treatment:
+        "Apply fungicides like Captan or Ziram after pruning infected areas.",
+      prevention:
+        "Remove infected fruits and maintain orchard hygiene.",
+      healthy: false,
+      govLink: "https://icar.org.in",
+    },
+    hi: {
+      name: "सेब का काला सड़न रोग",
+      about:
+        "यह रोग पत्तों और फलों को सड़ा देता है।",
+      treatment:
+        "कैप्टान या जिराम का छिड़काव करें।",
+      prevention:
+        "संक्रमित फल हटाएं।",
+      healthy: false,
+    },
+    mr: {
+      name: "सफरचंद काळा कुज",
+      about:
+        "हा रोग फळे व पाने कुजवतो.",
+      treatment:
+        "कॅप्टन किंवा जिराम वापरा.",
+      prevention:
+        "संक्रमित फळे काढून टाका.",
+      healthy: false,
+    },
+  },
+
+  "Tomato___Late_blight": {
+    en: {
+      name: "Tomato Late Blight",
+      about:
+        "Late blight is a serious fungal disease causing dark patches on tomato leaves and fruits.",
+      treatment:
+        "Spray Metalaxyl + Mancozeb or Copper fungicide immediately.",
+      prevention:
+        "Avoid water stagnation and grow resistant varieties.",
+      healthy: false,
+      govLink: "https://kvk.icar.gov.in",
+    },
+    hi: {
+      name: "टमाटर का झुलसा रोग",
+      about:
+        "यह गंभीर रोग है जो पत्तों और फलों को नष्ट कर देता है।",
+      treatment:
+        "मेटालेक्सिल + मैनकोजेब का छिड़काव करें।",
+      prevention:
+        "खेत में पानी जमा न होने दें।",
+      healthy: false,
+    },
+    mr: {
+      name: "टोमॅटो उशिरा करपा",
+      about:
+        "हा गंभीर रोग पानांवर काळे डाग निर्माण करतो.",
+      treatment:
+        "मेटालेक्सिल + मॅन्कोझेब फवारणी करा.",
+      prevention:
+        "पाणी साचू देऊ नका.",
+      healthy: false,
+    },
+  },
+
+  // 👉 Remaining diseases fallback-safe
+};
+
+export default diseaseDetails;

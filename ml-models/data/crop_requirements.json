@@ -1,0 +1,89 @@
+{
+  "rice": {
+    "about": "Rice is a water-loving crop mainly grown in rainy seasons.",
+    "water": "High water required. Keep 5–7 cm standing water in field.",
+    "irrigation": "Every 2–3 days",
+    "fertilizer": "Urea, DAP, Potash",
+    "pesticide_required": true,
+    "pesticides": ["Imidacloprid", "Chlorpyrifos"],
+    "best_season": "Kharif",
+    "soil_type": "Clay or loamy soil"
+  },
+
+  "wheat": {
+    "about": "Wheat is a winter crop grown in cool climate.",
+    "water": "Moderate water needed.",
+    "irrigation": "Every 7–10 days",
+    "fertilizer": "Urea, SSP",
+    "pesticide_required": true,
+    "pesticides": ["Malathion"],
+    "best_season": "Rabi",
+    "soil_type": "Well-drained loamy soil"
+  },
+
+  "maize": {
+    "about": "Maize grows well in warm climate and needs good sunlight.",
+    "water": "Medium water required.",
+    "irrigation": "Every 5–7 days",
+    "fertilizer": "NPK (20:20:0)",
+    "pesticide_required": true,
+    "pesticides": ["Carbaryl"],
+    "best_season": "Kharif",
+    "soil_type": "Sandy loam soil"
+  },
+
+  "cotton": {
+    "about": "Cotton is a commercial crop used in textile industry.",
+    "water": "Medium water required.",
+    "irrigation": "Every 7–10 days",
+    "fertilizer": "Urea, Potash",
+    "pesticide_required": true,
+    "pesticides": ["Acephate", "Neem Oil"],
+    "best_season": "Kharif",
+    "soil_type": "Black soil"
+  },
+
+  "sugarcane": {
+    "about": "Sugarcane is a long duration crop needing more water.",
+    "water": "Very high water required.",
+    "irrigation": "Every 5–6 days",
+    "fertilizer": "Urea, DAP, FYM",
+    "pesticide_required": true,
+    "pesticides": ["Chlorantraniliprole"],
+    "best_season": "Whole year",
+    "soil_type": "Deep fertile loamy soil"
+  },
+
+  "banana": {
+    "about": "Banana is a fruit crop grown in warm and humid climate.",
+    "water": "High water required.",
+    "irrigation": "Every 3–4 days",
+    "fertilizer": "Urea, Potash, Organic manure",
+    "pesticide_required": true,
+    "pesticides": ["Carbendazim"],
+    "best_season": "Year round",
+    "soil_type": "Rich loamy soil"
+  },
+
+  "potato": {
+    "about": "Potato grows underground and needs cool weather.",
+    "water": "Medium water required.",
+    "irrigation": "Every 6–8 days",
+    "fertilizer": "DAP, Potash",
+    "pesticide_required": true,
+    "pesticides": ["Mancozeb"],
+    "best_season": "Rabi",
+    "soil_type": "Sandy loam soil"
+  },
+
+  "tomato": {
+    "about": "Tomato is a vegetable crop grown in warm climate.",
+    "water": "Medium water required.",
+    "irrigation": "Every 4–6 days",
+    "fertilizer": "NPK, Vermicompost",
+    "pesticide_required": true,
+    "pesticides": ["Spinosad"],
+    "best_season": "All seasons",
+    "soil_type": "Well-drained loamy soil"
+  }
+}

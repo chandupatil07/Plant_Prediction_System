@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "cotton",
+    "name": "Cotton",
+    "typicalYieldKgPerHa": 800,
+    "preferredPHMin": 5.5,
+    "preferredPHMax": 7.5,
+    "moistureMin": 30,
+    "moistureMax": 60,
+    "rainySeasonSuitability": "moderate",
+    "growthStages": [],
+    "pesticideGuidelines": [],
+    "seedCostPerHa": 12000,
+    "fertilizerCostPerHa": 15000,
+    "avgLaborCostPerHa": 8000
+  },
+  {
+    "slug": "rice",
+    "name": "Rice",
+    "typicalYieldKgPerHa": 4000,
+    "preferredPHMin": 5.0,
+    "preferredPHMax": 6.5,
+    "moistureMin": 60,
+    "moistureMax": 90,
+    "rainySeasonSuitability": "high",
+    "growthStages": [],
+    "pesticideGuidelines": [],
+    "seedCostPerHa": 10000,
+    "fertilizerCostPerHa": 20000,
+    "avgLaborCostPerHa": 12000
+  }
+]
